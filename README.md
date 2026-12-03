@@ -20,6 +20,10 @@ Each assignment has its own folder (`AssignmentXX/`) holding the course module(s
 - Assignment 6: [Module06-Records-Storage](Assignment06/Module06-Records-Storage)
 - Assignment 7: [Module07-Security-Search](Assignment07/Module07-Security-Search)
 
+## Assignment 8: Midway Project
+
+- [Midterm: Reseller Inventory Manager](Assignment08/Midterm/README.md) - tracks items bought to resell (cost, price, stock, sales) with two classes, a dynamic array, binary search, pointers, and `.txt` file I/O. Report with screenshots: [output.pdf](Assignment08/Midterm/output.pdf).
+
 ## Assignment 9: Modules 8 and 9
 
 - [Module 8: Input validation code and explanation](Assignment09/Module08-Input-Validation/README.md) - builds on the record manager with strict whole-number checks, menu ranges, positive IDs, required names, length limits, duplicate protection, and retry messages.

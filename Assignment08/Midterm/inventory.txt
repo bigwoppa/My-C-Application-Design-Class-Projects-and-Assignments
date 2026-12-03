@@ -1,0 +1,6 @@
+# id|name|category|cost|price|quantity|unitsSold
+101|Nike Dunk Low|Shoes|80.00|140.00|2|0
+102|AirPods Pro Case|Electronics|4.50|18.00|10|0
+103|Vintage Band Tee|Clothing|8.00|35.00|5|0
+104|Carhartt Hoodie|Clothing|22.00|55.00|3|0
+105|Silver Chain|Accessories|12.00|40.00|4|0
