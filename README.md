@@ -34,6 +34,10 @@ Each assignment has its own folder (`AssignmentXX/`) holding the course module(s
 - [Module 11: Application showcase presentation](Assignment11/Module11-Application-Showcase/README.md) - 9-slide presentation (PDF) covering the problem, features, data flow, screenshots, how to use it, challenges, and future features.
 - [Module 13: Careers mini-project](Assignment11/Module13-Careers-Mini-Project/README.md) - the complete record manager: menus, roles, file storage in `records.csv`, input validation, ID and name search, and a plain-English search assistant.
 
+## Assignment 12: Module 10
+
+- [Module 10: Future of My Application](Assignment12/Module10-Future-of-AI/README.md) - five-year plan with three tasks AI could automate (search requests, validation tests, data cleanup) and two that stay with human developers (security and permissions, approving changes).
+
 ## Repository structure
 
 - `README.md` - this overview and links to each assignment
